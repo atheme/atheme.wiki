@@ -1,0 +1,8 @@
+## ChanServ SET EMAIL
+SET EMAIL allows you to change or set the email address associated with a channel. This is shown to all users in INFO.    
+
+Syntax: ``SET <#channel> EMAIL [email]``  
+Using the command in this way results in an email address being associated with the channel.    
+
+**Example:**  
+``/msg ChanServ SET #chat EMAIL some@email.address``  
