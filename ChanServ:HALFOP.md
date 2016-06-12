@@ -1,0 +1,14 @@
+## ChanServ HALFOP|DEHALFOP
+These commands perform status mode changes on a channel.    
+
+If you perform an operation on another user, they will be notified that you did it.    
+
+If the last parameter is omitted the action is performed on the person requesting the command.    
+
+Syntax: ``HALFOP|DEHALFOP <#channel> [nickname]``  
+
+**Examples:**  
+``/msg ChanServ HALFOP #foo``  
+``/msg ChanServ HALFOP #foo Beth``  
+``/msg ChanServ DEHALFOP #foo``  
+``/msg ChanServ DEHALFOP #foo Beth``  
