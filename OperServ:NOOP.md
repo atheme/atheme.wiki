@@ -1,0 +1,20 @@
+## OperServ NOOP
+
+NOOP allows you to deny IRCop access on a per-hostmask or per-server basis. If a matching user opers up, they will be killed.    
+
+Syntax: ``NOOP ADD HOSTMASK <nick!user@host> [reason]``  
+Syntax: ``NOOP ADD SERVER <mask> [reason]``    
+
+**Examples:**  
+``/msg OperServ NOOP ADD HOSTMASK *!*@some.spoof Abusive operator``   
+``/msg OperServ NOOP ADD SERVER bad.server Abusive admin``    
+
+Syntax: ``NOOP DEL HOSTMASK <nick!user@host>``  
+Syntax: ``NOOP DEL SERVER <mask>``    
+
+**Examples:**  
+``/msg OperServ NOOP DEL HOSTMASK *!some@operator.host``  
+``/msg OperServ NOOP DEL SERVER bad.server``    
+
+Syntax: ``NOOP LIST HOSTMASK``  
+Syntax: ``NOOP LIST SERVER``  
