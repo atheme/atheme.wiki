@@ -1,0 +1,9 @@
+## GameServ CALC
+
+CALC lets you do some simple mathematics with services. You can also specify a number of calculations that can be done at once.    
+
+Syntax: ``CALC [times] <expression>``    
+
+**Examples:**  
+``/msg GameServ CALC 6*8``  
+``/msg GameServ CALC 5 1+2``  
