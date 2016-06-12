@@ -1,3 +1,4 @@
+* [[Home]]
 * [Installation](https://github.com/atheme/atheme/blob/master/INSTALL)  
 * [GIT-Access](https://github.com/atheme/atheme/blob/master/GIT-Access)  
 * [[FAQs]]  
