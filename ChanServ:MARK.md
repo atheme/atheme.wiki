@@ -1,0 +1,9 @@
+## ChanServ MARK
+MARK allows operators to attach a note to a channel. For example, an operator could mark the channel of a spammer so that others know it has previously been warned.  _This command is available to Services Operators with the **user:mark** privilege._    
+
+MARK information will be displayed in INFO output.    
+
+Syntax: ``MARK <#channel> ON|OFF <reason>``  
+
+**Examples:**  
+``/msg ChanServ MARK #lobby ON Takeover: returned to bill``  
