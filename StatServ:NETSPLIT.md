@@ -1,0 +1,14 @@
+## StatServ NETSPLIT
+
+NETSPLIT allows you to monitor server splits.    
+
+Syntax: ``NETSPLIT LIST``    
+
+Lists all servers currently split from the network and how long they have been disconnected.    
+
+Syntax: ``NETSPLIT REMOVE <server>``    
+
+Removes a given server from the netsplit list.    
+
+**Example:**  
+``/msg StatServ NETSPLIT REMOVE moocow.int``  
