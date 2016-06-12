@@ -99,4 +99,76 @@ _NickServ Modules_
 ``modules/nickserv/vacation`` [[NickServ:VACATION]] command  
 ``modules/nickserv/verify`` [[NickServ:VERIFY]] command  
 ``modules/nickserv/vhost`` [[NickServ:VHOST]] command    
+
+_ChanServ Modules_  
+_Please note that ChanServ requires an authentication service, either NickServ or UserServ will do._  
+``modules/chanserv/main`` Core components  
+``modules/chanserv/access`` [[ChanServ:ACCESS]] command (simplified ACL editing)  
+``modules/chanserv/akick`` [[ChanServ:AKICK]] command  
+``modules/chanserv/ban`` [[ChanServ:BAN]] / UNBAN commands  
+``modules/chanserv/unban_self`` UNBAN self only _(load ban or this, **not both**)_  
+``modules/chanserv/close``  [[ChanServ:CLOSE]] command  
+``modules/chanserv/clone`` [[ChanServ:CLONE]] command  
+``modules/chanserv/clear`` [[ChanServ:CLEAR]] command  
+``modules/chanserv/clear_akicks`` CLEAR AKICKS command  
+``modules/chanserv/clear_bans`` CLEAR BANS command  
+``modules/chanserv/clear_flags`` CLEAR FLAGS command  
+``modules/chanserv/clear_users`` CLEAR USERS command  
+``modules/chanserv/count`` [[ChanServ:COUNT]] command  
+``modules/chanserv/drop`` [[ChanServ:DROP]] command  
+``modules/chanserv/fflags`` Forced flags changes [[ChanServ:FFLAGS]]  
+``modules/chanserv/flags`` [[ChanServ:FLAGS]] command  
+``modules/chanserv/ftransfer`` Forced foundership transfers [[ChanServ:FTRANSFER]]  
+``modules/chanserv/getkey`` [[ChanServ:GETKEY]] command  
+``modules/chanserv/halfop`` [[ChanServ:HALFOP]] / DEHALFOP commands  
+``modules/chanserv/help`` HELP command  
+``modules/chanserv/hold`` Channel expiry override ([[ChanServ:HOLD]] command)  
+``modules/chanserv/info`` [[ChanServ:INFO]] command  
+``modules/chanserv/invite`` [[ChanServ:INVITE]] command  
+``modules/chanserv/kick`` [[ChanServ:KICK]] / [[ChanServ:KICKBAN]] commands  
+``modules/chanserv/list`` [[ChanServ:LIST]] command  
+``modules/chanserv/mark`` [[ChanServ:MARK]] command  
+``modules/chanserv/moderate`` Services Operators must approve registration of channels instead of them being granted automatically. See also: [[ChanServ:ACTIVATE]], [[ChanServ:REJECT]] and [[ChanServ:WAITING]]  
+``modules/chanserv/op`` [[ChanServ:OP]] / DEOP commands  
+``modules/chanserv/owner`` [[ChanServ:OWNER]] / DEOWNER commands  
+``modules/chanserv/protect`` [[ChanServ:PROTECT]] / DEPROTECT commands  
+``modules/chanserv/quiet`` [[ChanServ:QUIET]] command  
+``modules/chanserv/recover`` [[ChanServ:RECOVER]] command  
+``modules/chanserv/register`` [[ChanServ:REGISTER]] command  
+``modules/chanserv/set_core`` SET command core  
+``modules/chanserv/set_email`` [[ChanServ:SET:EMAIL] command  
+``modules/chanserv/set_entrymsg`` [[ChanServ:SET:ENTRYMSG]] command  
+``modules/chanserv/set_fantasy`` [[ChanServ:SET:FANTASY]] command  
+``modules/chanserv/set_gameserv`` [[ChanServ:SET:GAMESERV]] command  
+``modules/chanserv/set_guard`` [[ChanServ:SET:GUARD]] command  
+``modules/chanserv/set_keeptopic`` [[ChanServ:SET:KEEPTOPIC]] command  
+``modules/chanserv/set_limitflags`` [[ChanServ:SET:LIMITFLAGS]] command  
+``modules/chanserv/set_mlock`` [[ChanServ:SET:MLOCK]] command  
+``modules/chanserv/set_prefix`` [[ChanServ:SET:PREFIX]] command  
+``modules/chanserv/set_private`` Channel info hiding ([[ChanServ:SET:PRIVATE]] command)  
+``modules/chanserv/set_property`` [[ChanServ:SET:PROPERTY]] command  
+``modules/chanserv/set_pubacl`` [[ChanServ:SET:PUBACL]] command  
+``modules/chanserv/set_restricted`` [[ChanServ:SET:RESTRICTED]] command  
+``modules/chanserv/set_secure`` [[ChanServ:SET:SECURE]] command  
+``modules/chanserv/set_topiclock`` [[ChanServ:SET:TOPICLOCK]] command  
+``modules/chanserv/set_url`` [[ChanServ:SET:URL]] command  
+``modules/chanserv/set_verbose`` [[ChanServ:SET:VERBOSE]] command  
+``modules/chanserv/status`` [[ChanServ:STATUS]] command  
+``modules/chanserv/sync`` [[ChanServ:SYNC]] command (and automatic ACL syncing)  
+``modules/chanserv/successor_acl`` Named Successor ACL flag (+S)  
+``modules/chanserv/taxonomy`` Channel metadata viewer ([[ChanServ:TAXONOMY]] command)  
+``modules/chanserv/template`` [[ChanServ:TEMPLATE]] command  
+``modules/chanserv/topic`` [[ChanServ:TOPIC]] and TOPICAPPEND commands  
+``modules/chanserv/voice`` [[ChanServ:VOICE]] / DEVOICE commands  
+``modules/chanserv/why`` [[ChanServ:WHY]] command  
+``modules/chanserv/xop`` VOP/HOP/AOP/SOP commands _(This module provides emulation of the ircservices XOP scheme ONLY.  Do not report discrepencies when using native commands to edit channel ACLs. This is intentional.)_  
+``modules/chanserv/antiflood`` Flood protection (This module should be loaded after at least chanserv/quiet if you want the autoquiet feature to work.)    
+
+_ChanFix Modules_  
+``modules/chanfix/main`` Core components    
+
+_OperServ Modules_  
+
+
+
 ** Under construction - more content coming soon! **
