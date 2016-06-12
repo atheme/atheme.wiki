@@ -1,0 +1,8 @@
+## NickServ SET NOOP
+
+SET NOOP prevents services from automatically opping you in channels you have access in. You can choose to op/voice yourself by using the OP and VOICE commands.    
+
+Syntax: ``SET NOOP ON|OFF``  
+
+**Example:**  
+``/msg NickServ SET NOOP ON``  
