@@ -1,0 +1,8 @@
+## HelpServ CLOSE
+
+Close the help request from the given nick. The user will be notified that their request was closed.    
+
+Syntax: ``CLOSE <nick>``    
+
+**Examples:**  
+``/msg HelpServ CLOSE Grue``  
