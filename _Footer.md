@@ -1,0 +1,1 @@
+If you **need support** or are **interested in contributing** to [the Atheme Group](https://atheme.github.io/), please find us on <a href="https://kiwiirc.com/client/chat.freenode.net/#atheme" target="_blank"><img src="http://www.xtheme.org/imgs/kiwi.png" height="24" width="24" border=0> <b>chat.freenode.net</b> in #Atheme</a>
