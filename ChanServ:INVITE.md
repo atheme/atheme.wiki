@@ -1,0 +1,7 @@
+## ChanServ INVITE
+INVITE requests services to invite you to the specified channel. This is useful if you use the +i channel mode.    
+
+Syntax: ``INVITE <#channel>``  
+
+**Examples:**  
+``/msg ChanServ INVITE #foo``  
