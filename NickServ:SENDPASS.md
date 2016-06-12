@@ -1,0 +1,14 @@
+## NickServ SENDPASS
+
+SENDPASS emails a key to the email address corresponding to the specified nickname that can be used to set a new password using SETPASS.    
+
+Syntax: ``SENDPASS <nickname>``  
+If the nickname is marked, you can override this using the FORCE keyword.    
+
+Syntax: ``SENDPASS <nickname> FORCE``  
+If a key has been emailed but not yet used, you can clear it using the CLEAR keyword.    
+
+Syntax: ``SENDPASS <nickname> CLEAR``  
+
+**Examples:**  
+``/msg NickServ SENDPASS foo``  
