@@ -1,0 +1,14 @@
+## NickServ VHOST
+
+VHOST allows operators to set a virtual host (also known as a spoof or cloak) on an account. This vhost will be set on the user immediately and each time they identify.    
+
+Syntax: ``VHOST <nickname> ON <vhost>``  
+Syntax: ``VHOST <nickname> OFF``  
+If the nickname is marked, you can override this using the FORCE keyword.    
+
+Syntax: ``VHOST <nickname> ON <vhost> FORCE``  
+Syntax: ``VHOST <nickname> OFF FORCE``  
+
+**Examples:**  
+``/msg NickServ VHOST spb ON may.explode.on.impact``  
+``/msg NickServ VHOST nenolod OFF``  
