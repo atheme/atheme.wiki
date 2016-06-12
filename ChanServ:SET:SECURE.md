@@ -1,0 +1,7 @@
+## ChanServ SET SECURE
+SET SECURE prevents anyone that's not on the channel's access lists from gaining operator or halfop status on the channel. This is useful if you're paranoid.    
+
+Syntax: ``SET <#channel> SECURE ON|OFF``  
+
+**Example:**  
+``/msg ChanServ SET #foo SECURE ON``  
