@@ -1,0 +1,10 @@
+## NickServ REGISTER
+
+This will register your current nickname with NickServ. This will allow you to assert some form of identity on the network and to be added to access lists. Furthermore, NickServ will warn users using your nick without identifying and allow you to kill ghosts. The password is a case-sensitive password that you make up. **Please write down or memorize your password!** You will need it later to change settings.    
+
+You have to confirm the email address. To do this, follow the instructions in the message sent to the email address.    
+
+Syntax: ``REGISTER <password> <email-address>``  
+
+**Examples:**  
+``/msg NickServ REGISTER bar foo@bar.com``  
