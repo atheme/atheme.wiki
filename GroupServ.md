@@ -1,0 +1,20 @@
+# GroupServ
+
+### Commands & Help
+* [[GroupServ:ACSNOLIMIT]]
+* [[GroupServ:DROP]]
+* [[GroupServ:FDROP]]
+* [[GroupServ:FFLAGS]]
+* [[GroupServ:FLAGS]]
+* [[GroupServ:INFO]]
+* [[GroupServ:JOIN]]
+* [[GroupServ:LIST]]
+* [[GroupServ:REGISTER]]
+* [[GroupServ:REGNOLIMIT]]
+* [[GroupServ:SET:CHANNEL]]
+* [[GroupServ:SET:DESCRIPTION]]
+* [[GroupServ:SET:EMAIL]]
+* [[GroupServ:SET:JOINFLAGS]]
+* [[GroupServ:SET:OPEN]]
+* [[GroupServ:SET:PUBLIC]]
+* [[GroupServ:SET:URL]]
