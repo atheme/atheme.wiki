@@ -35,7 +35,7 @@ _Crypto Module_ (Encrypts passwords in your services database)
 _(The ircservices, rawmd5 and rawsha1 modules are only recommended for use with a database converted from other services with password encryption.)_    
 _To transition between crypto schemes, load the preferred scheme first and as users login, they will be migrated to the new preferred scheme._  
 **Example**  
-``loadmodule "modules/crypto/pbkdf2v2";``
+``loadmodule "modules/crypto/pbkdf2v2";``  
 ``loadmodule "modules/crypto/pbkdf2";``  
 ``loadmodule "modules/crypto/posix";``  
 ``loadmodule "modules/crypto/ircservices";``    
@@ -46,16 +46,16 @@ _External Authentication Module_
 
 _NickServ Modules_  
 ``modules/nickserv/main`` Core NickServ components  
-``modules/nickserv/access`` Nickname access lists (hostmasks)  
+``modules/nickserv/access`` Nickname access lists (hostmasks) [[NickServ:ACCESS]]  
 ``modules/nickserv/badmail`` Bad email address blocking  
-``modules/nickserv/cert`` CertFP fingerprint management  
+``modules/nickserv/cert`` CertFP fingerprint management  [[NickServ:CERT]]  
 ``modules/nickserv/cracklib`` CrackLib password validation _(Requires CrackLid be installed on your system)_  
-``modules/nickserv/drop`` [[NickServ:DROP]] command
+``modules/nickserv/drop`` [[NickServ:DROP]] command  
 ``modules/nickserv/enforce`` Nickname enforcement  
 ``modules/nickserv/ghost`` [[NickServ:GHOST]] command  
 ``modules/nickserv/group`` GROUP and UNGROUP commands  
 ``modules/nickserv/help`` HELP command  
-``modules/nickserv/hold`` Nickname expiry override [[NickServ:HOLD]]
+``modules/nickserv/hold`` Nickname expiry override [[NickServ:HOLD]]  
 ``modules/nickserv/identify`` [[NickServ:IDENTIFY]] command  
 ``modules/nickserv/info`` [[NickServ:INFO]] command  
 ``modules/nickserv/info_lastquit`` Last quit message in INFO  
@@ -77,22 +77,22 @@ _NickServ Modules_
 ``modules/nickserv/sendpass_user`` Password retrieval allowed to normal users  
 ``modules/nickserv/set_core`` SET command core  
 ``modules/nickserv/set_accountname`` Change primary nickname [[NickServ:SET:ACCOUNTNAME]]  
-``modules/nickserv/set_email`` SET EMAIL command  
-``modules/nickserv/set_emailmemos`` SET EMAILMEMOS command  
-``modules/nickserv/set_enforcetime`` SET ENFORCETIME command  
-``modules/nickserv/set_hidemail`` SET HIDEMAIL command  
-``modules/nickserv/set_language`` SET LANGUAGE command  
-``modules/nickserv/set_nevergroup`` SET NEVERGROUP command  
-``modules/nickserv/set_neverop`` SET NEVEROP command  
-``modules/nickserv/set_nogreet`` SET NOGREET command  
-``modules/nickserv/set_nomemo`` SET NOMEMO command  
-``modules/nickserv/set_noop`` SET NOOP command  
-``modules/nickserv/set_password`` SET PASSWORD command  
+``modules/nickserv/set_email`` [[NickServ:SET:EMAIL]] command  
+``modules/nickserv/set_emailmemos`` [[NickServ:SET:EMAILMEMOS]] command  
+``modules/nickserv/set_enforcetime`` [[NickServ:SET:ENFORCETIME]] command  
+``modules/nickserv/set_hidemail`` [[NickServ:SET:HIDEMAIL]] command  
+``modules/nickserv/set_language`` [[NickServ:SET:LANGUAGE]] command  
+``modules/nickserv/set_nevergroup`` [[NickServ:SET:NEVERGROUP]] command  
+``modules/nickserv/set_neverop`` [[NickServ:SET:NEVEROP]] command  
+``modules/nickserv/set_nogreet`` [[NickServ:SET:NOGREET]] command  
+``modules/nickserv/set_nomemo`` [[NickServ:SET:NOMEMO]] command  
+``modules/nickserv/set_noop`` [[NickServ:SET:NOOP]] command  
+``modules/nickserv/set_password`` [[NickServ:SET:PASSWORD]] command  
 ``modules/nickserv/set_privmsg`` PRIVMSG instead of NOTICE [[NickServ:SET:PRIVMSG]]  
 ``modules/nickserv/set_private`` Account info hiding [[NickServ:SET:PRIVATE]]  
-``modules/nickserv/set_property`` SET PROPERTY command  
-``modules/nickserv/set_pubkey`` SET PUBKEY command  
-``modules/nickserv/set_quietchg`` SET QUIETCHG command  
+``modules/nickserv/set_property`` [[NickServ:SET:PROPERTY]] command  
+``modules/nickserv/set_pubkey`` [[NickServ:SET:PUBKEY]] command  
+``modules/nickserv/set_quietchg`` [[NickServ:SET:QUIETCHG]] command  
 ``modules/nickserv/setpass`` Password retrieval uses code (SETPASS cmd)  
 ``modules/nickserv/status`` [[NickServ:STATUS]] command  
 ``modules/nickserv/taxonomy`` Nickname metadata viewer [[NickServ:TAXONOMY]]  
