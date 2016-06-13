@@ -3,7 +3,7 @@
 This is the official Atheme wiki.  Please bear with us while more content is added and the wiki itself is sorted better.
 
 **Atheme Installation / Upgrading**
-* [Installation](https://github.com/atheme/atheme/blob/master/INSTALL)
+* [Installation](https://github.com/atheme/atheme/blob/master/INSTALL) (**Download Package at:** [https://atheme.github.io/](https://atheme.github.io/) or **git clone** ``https://github.com/atheme/atheme.git``)
 * [GIT-Access](https://github.com/atheme/atheme/blob/master/GIT-Access)
 * [[FAQs]]
 * [[Modules]]
