@@ -168,6 +168,82 @@ _ChanFix Modules_
 ``modules/chanfix/main`` Core components    
 
 _OperServ Modules_  
+``modules/operserv/main`` Core components  
+``modules/operserv/akill`` [[OperServ:AKILL]] system  
+``modules/operserv/clearchan`` [[OperServ:CLEARCHAN]] command  
+``modules/operserv/clones`` [[OperServ:CLONES]] system  
+``modules/operserv/compare`` [[OperServ:COMPARE]] command  
+``modules/operserv/greplog`` [[OperServ:GREPLOG]] command  
+``modules/operserv/help`` HELP command  
+``modules/operserv/ignore`` [[OperServ:IGNORE]] system  
+``modules/operserv/identify`` [[OperServ:IDENTIFY]] command  
+``modules/operserv/info`` [[OperServ:INFO]] command  
+``modules/operserv/inject`` [[OperServ:INJECT]] command  
+``modules/operserv/jupe`` [[OperServ:JUPE]] command  
+``modules/operserv/mode`` [[OperServ:MODE]] command  
+``modules/operserv/modinspect`` [[OperServ:MODINSPECT]] command  
+``modules/operserv/modlist`` [[OperServ:MODLIST]] command  
+``modules/operserv/modload`` [[OperServ:MODLOAD]] command  
+``modules/operserv/modreload`` [[OperServ:MODRELOAD]] command  
+``modules/operserv/modunload`` [[OperServ:MODUNLOAD]] command  
+``modules/operserv/noop`` [[OperServ:NOOP]] system  
+``modules/operserv/override`` Override access ([[OperServ:OVERRIDE]] command)  
+``modules/operserv/rakill`` Regex mass akill ([[OperServ:RAKILL]] command)  
+``modules/operserv/raw`` [[OperServ:RAW]] command _Taints your support!_  
+``modules/operserv/readonly`` [[OperServ:READONLY]] command  
+``modules/operserv/rehash`` [[OperServ:REHASH]] command  
+``modules/operserv/restart [[OperServ:RESTART]] command  
+``modules/operserv/rmatch`` Display regex matching ([[OperServ:RMATCH]] command)  
+``modules/operserv/rnc`` Most common realnames ([[OperServ:RNC]] command)  
+``modules/operserv/rwatch`` [[OperServ:RWATCH]] system  
+``modules/operserv/set`` **Temporarily** modify config options ([[OperServ:SET]] command)  
+``modules/operserv/sgline`` [[OperServ:SGLINE]] system  
+``modules/operserv/shutdown`` [[OperServ:SHUTDOWN]] command  
+``modules/operserv/soper`` Non-config oper privileges ([[OperServ:SOPER]] command)  
+``modules/operserv/specs`` Oper privilege display ([[OperServ:SPECS]] command)  
+``modules/operserv/sqline`` [[OperServ:SQLINE]] system  
+``modules/operserv/update`` [[OperServ:UPDATE]] command _(save databases to disk)_  
+``modules/operserv/uptime`` [[OperServ:UPTIME]] command _(and information about Services registrations)_    
+
+_MemoServ Modules_  
+``modules/memoserv/main`` Core components  
+``modules/memoserv/help`` HELP command  
+``modules/memoserv/send`` [[MemoServ:SEND]] command  
+``modules/memoserv/sendops`` Channel memos ([[MemoServ:SENDOPS]] command)  
+``modules/memoserv/sendgroup`` Group memos ([[MemoServ:SENDGROUP]] command)  
+``modules/memoserv/list`` [[MemoServ:LIST]] command  
+``modules/memoserv/read`` [[MemoServ:READ]] command  
+``modules/memoserv/forward`` [[MemoServ:FORWARD]] command  
+``modules/memoserv/delete`` [[MemoServ:DELETE]] command  
+``modules/memoserv/ignore`` [[MemoServ:IGNORE]] command    
+
+_Global Module_  
+``modules/global/main`` Global Notice Service **requires OperServ for full functionality**    
+
+_InfoServ Module_  
+``modules/infoserv/main`` Informational Notice Service    
+
+_SASL Agent Modules_  
+``modules/saslserv/main`` Core components  
+``modules/saslserv/plain`` PLAIN mechanism  
+``modules/saslserv/ecdsa-nist256p-challenge`` ECDSA-NIST256p-CHALLENGE **requires SSL**  
+``modules/saslserv/authcookie`` AUTHCOOKIE mechanism (for IRIS)  
+``modules/saslserv/external`` EXTERNAL mechanism (IRCv3.1+)    
+
+_GameServ Modules_  
+``modules/gameserv/main`` Core components  
+``modules/gameserv/dice`` [[GameServ:DICE]] / WOD commands  
+``modules/gameserv/eightball`` [[GameServ:EIGHTBALL]] command  
+``modules/gameserv/gamecalc`` Game-specific dice calculators  
+``modules/gameserv/help`` HELP commands  
+``modules/gameserv/lottery`` [[GameServ:LOTTERY]] command  
+``modules/gameserv/namegen`` [[GameServ:NAMEGEN]] command  
+``modules/gameserv/rps`` [[GameServ:RPS]] command    
+
+_RPGServ Modules_  
+
+
+
 
 
 
