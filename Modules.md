@@ -49,7 +49,7 @@ _NickServ Modules_
 ``modules/nickserv/access`` Nickname access lists (hostmasks) [[NickServ:ACCESS]]  
 ``modules/nickserv/badmail`` Bad email address blocking  
 ``modules/nickserv/cert`` CertFP fingerprint management  [[NickServ:CERT]]  
-``modules/nickserv/cracklib`` CrackLib password validation _(Requires CrackLid be installed on your system)_  
+``modules/nickserv/cracklib`` CrackLib password validation _(Requires CrackLib be installed on your system)_  
 ``modules/nickserv/drop`` [[NickServ:DROP]] command  
 ``modules/nickserv/enforce`` Nickname enforcement  
 ``modules/nickserv/ghost`` [[NickServ:GHOST]] command  
